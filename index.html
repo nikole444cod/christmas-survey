@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Survey</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true"></div>
+
+    <main class="container">
+        <header>
+            <h1>🎄 Christmas Survey 🎄</h1>
+            <p>Share your holiday spirit with us!</p>
+        </header>
+
+        <!-- ВАЖНО: Замените YOUR_FORM_ID на ваш ID из Formspree -->
+        <form id="surveyForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            
+            <div class="question">
+                <label for="q1">Have you ever tried writing a letter to Santa Claus or making a wish list in English?</label>
+                <textarea id="q1" name="q1_santa_letter" rows="2" placeholder="Yes, I have... / No, I haven't..."></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q2">Would you participate in a school project where you write letters to teenagers in English-speaking countries for Christmas?</label>
+                <textarea id="q2" name="q2_school_project" rows="2" placeholder="Yes, I would love to... / No, because..."></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q3">What is the most important Christmas tradition in your family?</label>
+                <textarea id="q3" name="q3_tradition" rows="2" placeholder="The most important tradition is..."></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q4">What is more exciting: giving gifts or receiving them? What would you like to receive for Christmas?</label>
+                <textarea id="q4" name="q4_gifts" rows="2" placeholder="I think giving is more exciting..."></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q5">What is your favorite Christmas dish?</label>
+                <textarea id="q5" name="q5_dish" rows="2" placeholder="My favorite dish is..."></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q6">Where do you celebrate Christmas?</label>
+                <textarea id="q6" name="q6_place" rows="2" placeholder="We usually celebrate at..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send My Answers 🎁</button>
+        </form>
+        
+        <div id="form-status"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
